@@ -2,8 +2,8 @@
 
 ## Team Members
 
-   Rajkumar Rajendran
-   Harshinidevi Rajkumar
+   Rajkumar Rajendran,
+   Harshinidevi Rajkumar,
    Dhivashyajos David
 
 ---
